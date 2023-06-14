@@ -1,0 +1,1 @@
+Agregamos un Grafico de imagenes que reflejen los datos trabajados en la tabla y banco de datos
