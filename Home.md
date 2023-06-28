@@ -8,7 +8,10 @@ Tambien se mostraran graficos de los datos, se crearan distintas maneras de repr
 Se modificaran las salidas de representacion de datos. Para que el codigo sea ejecutable.
 La idea es trabajar en equipo dando lo mejor de cada uno, segun lo aprendido en este cuatrimestre.
 Aporte al proyecto, de Andrea Llavel
+LAGUI.PY ES LA PRIMER GUI
+
 # Practica de tabla Sqlite3
+# PRIMER TABLA
 import sqlite3
 
 conn=sqlite3.connect('Plataforma.db')
@@ -21,3 +24,22 @@ def create_table():
 	conn.close()
 
 create_table()
+
+LA GUI MODIF ES LA MODIFICADA
+#Rocio Pulitta: Se realizaron los cambios para que el codigo funcione correctamente
+from tkinter import *
+import tkinter as tk
+from tkinter import messagebox as mb
+import sqlite3
+import sys
+from PIL import Image, ImageTk
+
+# Configuración de la ventana Principal
+
+ventana = tk.Tk()
+ventana.title("Plataforma Uteniana")
+ventana.geometry("940x400+50+50")
+ventana.config(bg="white")
+ventana.iconbitmap(sys.executable)
+
+db = sqlite3.connect('Plataforma.db')
