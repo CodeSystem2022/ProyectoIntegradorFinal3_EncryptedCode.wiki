@@ -203,3 +203,37 @@ ax.set_ylabel('Calificaciones')
 plt.tight_layout()
 plt.show()
 
+# Codigo guimodificadalucas.py
+
+import tkinter
+import tkinter.ttk as ttk
+import tkinter as tk
+from tkinter import messagebox as mb
+import sqlite3
+import matplotlib.pyplot as plt
+
+ crear clase ventanaprincipal
+class VentanaPrincipal(tk.Tk):
+    def __init__(self):
+        super().__init__()
+        self.title("Plataforma Uteniana")
+        self.geometry("500x400")
+        self.config(bg="white")
+
+        self.create_menu()
+
+        self.tabControl = tk.ttk.Notebook(self)
+        self.tabControl.pack(expand=1, fill="both")
+
+         Primera pestaña: Registro
+        self.tab1 = tk.Frame(self.tabControl)
+        self.tabControl.add(self.tab1, text="Registro")
+        RegistroVentana(self.tab1, self)
+        label_example = tk.Label(self, text="Registro", bg="white", font=("Comic Sans MS", 16), fg="red")
+
+        
+ *****
+# EL EQUIPO DE ENCRYPTED CODE TENIA EL OBJETIVO DE LA IDEA PLANTEADA EN EL PROYECTO,DE QUE CADA INTEGRANTE COMPROMETIDO EN EL:
+# MUESTRE SU EXPERIENCIA EN BASE A LO APRENDIDO EN EL CUATRIMESTRE TRABAJANDO EN LA MODIFICACION DEL CODIGO LIBREMENTE,
+# CON UNA EXITOSA EJECUCION Y CUMPLIMIENTO DE TAREAS ASIGNADAS.
+
